@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Train the brain</string>
+    <string name="hello">Начать</string>
+    <string name="main_fragment_text">Какое-то приветствие</string>
+    <string name="text_results">Результаты</string>
+    <string name="button_start_over">Начать заново</string>
+    <string name="open_date_picker">Выбрать дату рождения</string>
+    <string name="choose_dialog_title">Выберите дату рождения</string>
+    <string name="button_back_question_fragment">Назад</string>
+    <string name="button_send_question_fragment">Отправить</string>
+</resources>

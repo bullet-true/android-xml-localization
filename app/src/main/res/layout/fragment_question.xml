@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="14dp"
+    android:orientation="vertical"
+    tools:context=".QuestionFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/text_view_question_one"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="question_one"
+            android:textAppearance="@style/TitleStyleTextAppearance"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_question_one"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/text_view_question_one">
+
+            <RadioButton
+                android:id="@+id/radio_button_group_one_answer_one"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_one" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_one_answer_two"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_two" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_one_answer_three"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_three" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_one_answer_four"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_four" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/text_view_question_two"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="question_two"
+            android:textAppearance="@style/TitleStyleTextAppearance"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/radio_group_question_one" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_question_two"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/text_view_question_two">
+
+            <RadioButton
+                android:id="@+id/radio_button_group_two_answer_one"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_one" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_two_answer_two"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_two" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_two_answer_three"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_three" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_two_answer_four"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_four" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/text_view_question_three"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="question_three"
+            android:textAppearance="@style/TitleStyleTextAppearance"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/radio_group_question_two" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_question_three"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/text_view_question_three">
+
+            <RadioButton
+                android:id="@+id/radio_button_group_three_answer_one"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_one" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_three_answer_two"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_two" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_three_answer_three"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_three" />
+
+            <RadioButton
+                android:id="@+id/radio_button_group_three_answer_four"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="answer_four" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/button_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/button_back_question_fragment"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/radio_group_question_three" />
+
+        <Button
+            android:id="@+id/button_send"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/button_send_question_fragment"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/radio_group_question_three" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

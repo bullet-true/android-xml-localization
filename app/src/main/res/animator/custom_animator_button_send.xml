@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="5000"
+    android:interpolator="@android:interpolator/accelerate_decelerate"
+    android:repeatMode="reverse"
+    android:repeatCount="4"
+    android:propertyName="textColor"
+    android:valueFrom="#B71C1C"
+    android:valueTo="#FFEE58"
+    android:valueType="colorType" >
+</objectAnimator>

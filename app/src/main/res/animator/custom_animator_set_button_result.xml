@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:ordering="together">
+
+    <objectAnimator
+        android:duration="4000"
+        android:interpolator="@android:interpolator/accelerate_decelerate"
+        android:propertyName="textColor"
+        android:repeatCount="3"
+        android:repeatMode="reverse"
+        android:valueFrom="#AD1457"
+        android:valueTo="#283593"
+        android:valueType="colorType" />
+
+    <objectAnimator
+        android:duration="3000"
+        android:interpolator="@android:interpolator/accelerate_decelerate"
+        android:repeatCount="1">
+        <propertyValuesHolder
+            android:propertyName="rotationX"
+            android:valueFrom="0"
+            android:valueTo="720"
+            android:valueType="floatType" />
+    </objectAnimator>
+</set>

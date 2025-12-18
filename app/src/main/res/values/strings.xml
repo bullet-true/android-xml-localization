@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Train the brain</string>
+    <string name="hello">Start</string>
+    <string name="main_fragment_text">Some greeting</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="text_results">Results</string>
+    <string name="button_start_over">Start again</string>
+    <string name="open_date_picker">Choose a date of birth</string>
+    <string name="choose_dialog_title">Choose your date of birth</string>
+    <string name="button_back_question_fragment">Back</string>
+    <string name="button_send_question_fragment">Send</string>
+</resources>
